@@ -18,8 +18,6 @@ response = session.get('https://aolweb.meb.gov.tr/ogrenci_giris.aspx', headers=h
 response.encoding = 'utf-8_tr-TR'
 
 soup = BeautifulSoup(response.text, 'html.parser')
-
-quotes = []
 captcha_img = soup.find('img', id='imgKontrol')
 
 if captcha_img:
